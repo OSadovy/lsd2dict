@@ -1,0 +1,5 @@
+# Generated: the decompiled DSL is ~865M and the built databases ~148M, both
+# reproducible from the .lsd sources with `make'.
+/dsl/
+/build/
+*.elc
