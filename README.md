@@ -53,3 +53,5 @@ dictd answers a `*` search in config order, so put general dictionaries before
 specialised ones. Only the built databases are tracked as build products —
 `dsl/` and `build/` are generated and ignored, so a fresh clone rebuilds them
 from the `.lsd` sources.
+
+MIT licensed, as is the bundled decompiler.
